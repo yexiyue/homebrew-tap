@@ -1,25 +1,25 @@
 class Trnovel < Formula
   desc "Terminal reader for novel"
   homepage "https://yexiyue.github.io/TRNovel"
-  version "0.19.0"
+  version "0.19.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/yexiyue/TRNovel/releases/download/trnovel-v0.19.0/trnovel-aarch64-apple-darwin.tar.xz"
-      sha256 "2d90594882961b03f109eeeed0e576bbc82f7656d40970ceab6109c23fa173a7"
+      url "https://github.com/yexiyue/TRNovel/releases/download/trnovel-v0.19.1/trnovel-aarch64-apple-darwin.tar.xz"
+      sha256 "0f5f4f53c6eb4ecd0fe860a6b01ef3f8c012bb39d109b16031239d648a9ca389"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/yexiyue/TRNovel/releases/download/trnovel-v0.19.0/trnovel-x86_64-apple-darwin.tar.xz"
-      sha256 "b7b669253ec22cbfc8ac1bda81c8ab3e6a45b1086795224104897c6f50f0ddff"
+      url "https://github.com/yexiyue/TRNovel/releases/download/trnovel-v0.19.1/trnovel-x86_64-apple-darwin.tar.xz"
+      sha256 "b328a7c7c45b744eae7a913f9127998d2daafcff46570d51a7d6db0e2681cc8d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/yexiyue/TRNovel/releases/download/trnovel-v0.19.0/trnovel-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "44cb766b6333daf541084b40e91e79e8adcf7d4f1d8a177ca688d4e40ee24ed9"
+      url "https://github.com/yexiyue/TRNovel/releases/download/trnovel-v0.19.1/trnovel-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "d6592b5f1434ad41af8a3b67270b2cdcd4910e3ffdd1ac45122eab5b20ea0951"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/yexiyue/TRNovel/releases/download/trnovel-v0.19.0/trnovel-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e98eb5db05efcc015d1f101dfff6eac1e5dc9cb2f77e3f76daafc5fb8a76d7d4"
+      url "https://github.com/yexiyue/TRNovel/releases/download/trnovel-v0.19.1/trnovel-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8da85be1fb5239962e46d33798bc2d9a01da39b3b555a09bcf157ba94290353e"
     end
   end
   license "MIT"

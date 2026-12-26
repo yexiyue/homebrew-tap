@@ -1,14 +1,14 @@
 class Talechime < Formula
   desc "Local speech synthesis, continuous listening and JSON Lines worker"
   homepage "https://github.com/yexiyue/talechime"
-  version "0.7.1"
+  version "0.8.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/yexiyue/talechime/releases/download/talechime-v0.7.1/talechime-aarch64-apple-darwin.tar.xz"
-    sha256 "946e311ee08d32741459aeebb19319d972d24c0cb1154acaff0612c327a708a9"
+    url "https://github.com/yexiyue/talechime/releases/download/talechime-v0.8.1/talechime-aarch64-apple-darwin.tar.xz"
+    sha256 "5ff3a643de1ddf2097e6d1445e23eddaa86286df55edf2958bc247873f0d4595"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/yexiyue/talechime/releases/download/talechime-v0.7.1/talechime-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "d35ffbb3e80dca9128ec7c09741690729d71527e9852a251bcca6555d19a3d29"
+    url "https://github.com/yexiyue/talechime/releases/download/talechime-v0.8.1/talechime-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "019acbdf5bf344a40bfd5f38c875160b830d005d9b6839edbe7c36d5609fcf50"
   end
   license "MIT"
 
